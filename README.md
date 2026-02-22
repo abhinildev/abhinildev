@@ -88,12 +88,7 @@
 
 ---
 
-### 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhinildev&show_icons=true&theme=radical" alt="Abhinil Stats"/>  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhinildev&theme=radical" alt="Streak"/>  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinildev&layout=compact&theme=radical" alt="Top Langs"/>
-</p>
+
 
 ---
 
