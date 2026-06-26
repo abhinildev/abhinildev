@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Abhinil</h1>
-<h3 align="center">An aspiring software engineer with interestest in distributed systems.</h3>
+<h3 align="center">An aspiring software engineer with interests in distributed systems.</h3>
 
 - 📫 How to reach me **savarniabhinil@gmail.com**
 
